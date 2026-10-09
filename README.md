@@ -1,6 +1,6 @@
 <div align="center">
 
-# Carlos Pérez
+# EC
 
 **Building internal tools for IT operations**  
 Python · APIs · Automation
